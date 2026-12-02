@@ -1,0 +1,17 @@
+[project]
+name = "tablecheck"
+version = "0.1.0"
+description = "两份表按主键对齐比较，输出四类差异"
+requires-python = ">=3.9"
+readme = "README.md"
+license = { text = "MIT" }
+
+[project.scripts]
+tablecheck = "tablecheck.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
